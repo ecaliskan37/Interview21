@@ -73,7 +73,7 @@ const Captcha = ({ handleX }) => {
   return (
     <>
       <p className="text-center w-1/4 mt-10">{id} yi seçiniz</p>
-      <button className="text-white bg-blue-700 px-2 py-2.5 me-2 mb-2" onClick={handleChange}>Değiştir</button>
+      <button className="text-white bg-red-700 px-2 py-2.5 me-2 mb-2" onClick={handleChange}>Değiştir</button>
       <div className="grid grid-cols-3 m-10 w-1/5">
         <div className="box" onClick={() => handleClick(1)}>1</div>
         <div className="box" onClick={() => handleClick(2)}>2</div>
